@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e6">
+  <meta name="description" content="京西有惊喜 · 福到石景山，2027 丁未羊年文创礼盒营销全案。">
+  <title>京西岁华 · 器物纳福｜2027 羊年文创礼盒商业提案</title>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="screen.css">
+  <link rel="stylesheet" href="v2.css">
+  <link rel="stylesheet" href="print.css" media="print">
+  <script defer src="assets/manifest.js"></script>
+  <script defer src="catalogue.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <filter id="seal-ink" x="-12%" y="-12%" width="124%" height="124%">
+        <feTurbulence type="fractalNoise" baseFrequency=".64" numOctaves="3" seed="22" result="grain"/>
+        <feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 3 0 0 -.51" result="wear"/>
+        <feComposite in="SourceGraphic" in2="wear" operator="in" result="ink"/>
+        <feDisplacementMap in="ink" in2="grain" scale=".72" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <symbol id="seal-jingxi" viewBox="0 0 90 90">
+        <g filter="url(#seal-ink)">
+          <rect x="6" y="6" width="78" height="78" rx="4" fill="none" stroke="currentColor" stroke-width="3"/>
+          <rect x="11" y="11" width="68" height="68" rx="2" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text class="seal-type" x="45" y="42" font-size="30" fill="currentColor">京</text>
+          <text class="seal-type" x="45" y="72" font-size="30" fill="currentColor">西</text>
+        </g>
+      </symbol>
+      <symbol id="seal-fu" viewBox="0 0 90 90">
+        <g filter="url(#seal-ink)">
+          <circle cx="45" cy="45" r="39" fill="none" stroke="currentColor" stroke-width="3"/>
+          <circle cx="45" cy="45" r="33.5" fill="none" stroke="currentColor" stroke-width="1"/>
+          <text class="seal-type" x="45" y="63" font-size="50" fill="currentColor">福</text>
+        </g>
+      </symbol>
+      <symbol id="seal-taste" viewBox="0 0 146 58">
+        <g filter="url(#seal-ink)">
+          <rect x="3" y="4" width="140" height="50" rx="3" fill="currentColor"/>
+          <rect x="8" y="9" width="130" height="40" rx="2" fill="none" stroke="var(--seal-paper,#f5f0e6)" stroke-width="1.1"/>
+          <text class="seal-type" x="73" y="38" font-size="24" letter-spacing="3" fill="var(--seal-paper,#f5f0e6)">山水有味</text>
+        </g>
+      </symbol>
+      <symbol id="seal-yang" viewBox="0 0 90 90">
+        <g filter="url(#seal-ink)">
+          <rect x="6" y="6" width="78" height="78" rx="4" fill="currentColor"/>
+          <rect x="11" y="11" width="68" height="68" rx="2" fill="none" stroke="var(--seal-paper,#f5f0e6)" stroke-width="1.2"/>
+          <path d="M45 11V79M11 45H79" fill="none" stroke="var(--seal-paper,#f5f0e6)" stroke-width=".7"/>
+          <g class="seal-type" fill="var(--seal-paper,#f5f0e6)" font-size="26">
+            <text x="62" y="37">丁</text><text x="62" y="71">未</text>
+            <text x="28" y="37">吉</text><text x="28" y="71">羊</text>
+          </g>
+        </g>
+      </symbol>
+
+      <symbol id="icon-print" viewBox="0 0 20 20"><path d="M5 7V3h10v4m0 6h3V7H2v6h3m0-2h10v6H5zm10-2h1"/></symbol>
+      <symbol id="icon-upload" viewBox="0 0 20 20"><path d="M3 12v5h14v-5M10 3v10M6 7l4-4 4 4"/></symbol>
+      <symbol id="icon-copy" viewBox="0 0 20 20"><path d="M7 7h10v10H7zm6-2V3H3v10h2"/></symbol>
+      <symbol id="icon-expand" viewBox="0 0 20 20"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></symbol>
+      <symbol id="icon-close" viewBox="0 0 20 20"><path d="m5 5 10 10m0-10L5 15"/></symbol>
+      <symbol id="icon-chevron-left" viewBox="0 0 20 20"><path d="m12 4-6 6 6 6"/></symbol>
+      <symbol id="icon-chevron-right" viewBox="0 0 20 20"><path d="m8 4 6 6-6 6"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#proposal">跳到提案正文</a>
+  <header class="masthead screen-only">
+    <div class="masthead-inner">
+      <a class="brand" href="#section-01" aria-label="返回封面 京西有惊喜 · 福到石景山">
+        <svg class="brand-seal" aria-hidden="true"><use href="#seal-jingxi"/></svg>
+        <span>京西有惊喜 <i>·</i> 福到石景山</span>
+      </a>
+      <div class="masthead-actions">
+        <button type="button" class="action action-light" id="pitch-button" aria-pressed="false" title="快捷键 P">净版演示 <kbd>P</kbd></button>
+        <button type="button" class="action action-light" id="show-import" title="按资产 ID 批量导入画稿"><svg class="icon" aria-hidden="true"><use href="#icon-upload"/></svg><span>导入画稿</span></button>
+        <button type="button" class="action action-solid" id="print-button"><svg class="icon" aria-hidden="true"><use href="#icon-print"/></svg><span>导出 PDF</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="proposal" class="screen-only">
+    <section id="section-01" class="cover cover-traditional" aria-labelledby="cover-title">
+      <div class="shell cover-spread">
+        <div class="cover-copy">
+          <p class="eyebrow cover-date"><span>二〇二七 · 丁未羊年</span></p>
+          <h1 id="cover-title"><span>京西岁华</span><span>器物纳福</span></h1>
+          <p class="cover-subtitle">三大文创礼盒营销全案</p>
+          <p class="cover-slogan">京西有惊喜 · 福到石景山</p>
+          <div class="cover-toggles" aria-label="封面视觉预览">
+            <button type="button" aria-pressed="true" data-cover="traditional"><span class="cover-dot vermilion"></span>宫墙朱红</button>
+            <button type="button" aria-pressed="false" data-cover="creative"><span class="cover-dot ivory"></span>冷金宣白</button>
+          </div>
+        </div>
+        <div class="cover-art">
+          <svg class="cover-year-seal" aria-hidden="true"><use href="#seal-yang"/></svg>
+          <div id="cover-figure" class="cover-figure"></div>
+          <p class="cover-fig-meta"><span id="cover-track-name">传统典藏</span><span id="cover-art-name">三阳开泰 · 步步高升</span></p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="chapter-nav" aria-label="提案章节">
+      <div class="shell chapter-links">
+        <a href="#section-01" aria-current="location"><span>封面</span></a>
+        <a href="#section-02"><span>品牌策略</span></a>
+        <a href="#section-03"><span>视觉识别</span></a>
+        <a href="#section-04"><span>纹样库</span></a>
+        <a href="#section-05"><span>京味酱礼</span></a>
+        <a href="#section-06"><span>福饼礼盒</span></a>
+        <a href="#section-07"><span>羊年发财桶</span></a>
+        <a href="#section-08"><span>整合营销</span></a>
+      </div>
+    </nav>
+
+    <nav id="pitch-rail" class="pitch-rail" aria-label="演示章节进度" hidden></nav>
+    <div id="chapters"></div>
+    <noscript><p class="shell">请启用 JavaScript 以查看八章提案与图片灯箱。</p></noscript>
+  </main>
+
+  <footer class="colophon screen-only">
+    <div class="shell colophon-inner"><span>京西有惊喜 · 福到石景山</span><a href="资产校验.txt">资产校验清单</a></div>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox screen-only" aria-labelledby="lightbox-title">
+    <div class="lightbox-toolbar">
+      <div><strong id="lightbox-title"></strong><span id="lightbox-counter"></span></div>
+      <div class="lightbox-actions">
+        <button type="button" id="lightbox-zoom" aria-pressed="false">放大细节</button>
+        <button type="button" class="icon-button" data-close-dialog aria-label="关闭大图"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightbox-stage" tabindex="0" aria-label="图片查看区域"><div class="lightbox-image"><img id="lightbox-img" alt=""></div></div>
+    <div class="lightbox-footer">
+      <button type="button" class="icon-button" id="lightbox-prev" aria-label="上一张"><svg class="icon" aria-hidden="true"><use href="#icon-chevron-left"/></svg></button>
+      <p id="lightbox-caption"></p>
+      <button type="button" class="icon-button" id="lightbox-next" aria-label="下一张"><svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg></button>
+    </div>
+  </dialog>
+
+  <dialog id="import-dialog" class="import-dialog screen-only" aria-labelledby="import-title">
+    <div class="import-head"><h2 id="import-title">替换展示画稿</h2><button type="button" class="icon-button" data-close-dialog aria-label="关闭导入画稿"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+    <p>沿用随包素材文件名即可批量替换。请选用符合零建筑规范的 JPG、PNG、WebP 或 AVIF。替换结果保存在当前浏览器，也会进入打印版。</p>
+    <ul id="import-list"></ul>
+    <p class="import-status" id="import-status" role="status"></p>
+    <div class="import-actions"><button type="button" class="action action-solid" id="pick-files"><svg class="icon" aria-hidden="true"><use href="#icon-upload"/></svg>选择图片</button></div>
+    <input type="file" id="pending-files" multiple hidden accept=".jpg,.jpeg,.png,.webp,.avif">
+  </dialog>
+
+  <div class="toast screen-only" id="toast" role="status" aria-live="polite"></div>
+  <div id="print-book" class="print-book"></div>
+</body>
+</html>
